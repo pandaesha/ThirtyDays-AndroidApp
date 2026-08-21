@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">30 Days of Improving Yourself</string>
+
+    <string name="tip1_title">Wake Up Early</string>
+    <string name="tip1_des">Start your day at 5:30 AM. Use the quiet morning hours to plan your day, enjoy a peaceful breakfast, and set a positive tone for everything that follows.</string>
+
+    <string name="tip2_title">Drink More Water</string>
+    <string name="tip2_des">Aim to drink 8 glasses of water today. Staying hydrated improves your energy levels, skin health, and helps your brain function at its best.</string>
+
+    <string name="tip3_title">Read 10 Pages</string>
+    <string name="tip3_des">Pick up a book you have been meaning to read and commit to just 10 pages. Reading daily expands your knowledge and reduces stress significantly.</string>
+
+    <string name="tip4_title">Exercise for 20 Minutes</string>
+    <string name="tip4_des">Go for a walk, do some stretching, or follow a home workout. Just 20 minutes of movement a day can transform your physical and mental health.</string>
+
+    <string name="tip5_title">No Social Media Today</string>
+    <string name="tip5_des">Take a full day break from all social media platforms. Use this time to reconnect with yourself, be present in the moment, and notice how your mood improves.</string>
+
+    <string name="tip6_title">Write in a Journal</string>
+    <string name="tip6_des">Spend 10 minutes writing your thoughts, feelings, and goals. Journaling helps you process emotions, track progress, and gain clarity about what truly matters to you.</string>
+
+    <string name="tip7_title">Clean Your Space</string>
+    <string name="tip7_des">Tidy up your room or workspace today. A clean environment reduces anxiety, improves focus, and creates a sense of calm that positively impacts your productivity.</string>
+
+    <string name="tip8_title">Practice Gratitude</string>
+    <string name="tip8_des">Write down 3 things you are grateful for today. Practicing gratitude daily shifts your mindset from what is lacking to what is abundant in your life.</string>
+
+    <string name="tip9_title">Learn Something New</string>
+    <string name="tip9_des">Watch a tutorial, read an article, or pick up a new skill today. Dedicating time to learning keeps your mind sharp and opens new doors of opportunity.</string>
+
+    <string name="tip10_title">Call a Loved One</string>
+    <string name="tip10_des">Reach out to a family member or old friend today. Nurturing relationships is one of the most important investments you can make for your emotional wellbeing.</string>
+
+    <string name="tip11_title">Meditate for 5 Minutes</string>
+    <string name="tip11_des">Sit quietly and focus on your breathing for just 5 minutes. Meditation reduces stress, improves concentration, and helps you feel more centered throughout the day.</string>
+
+    <string name="tip12_title">Eat a Healthy Meal</string>
+    <string name="tip12_des">Prepare or choose a nutritious meal full of vegetables, protein, and whole grains. What you eat directly impacts your energy, mood, and long term health.</string>
+
+    <string name="tip13_title">Go Outside</string>
+    <string name="tip13_des">Spend at least 30 minutes outdoors today. Fresh air and natural light boost your vitamin D levels, improve your mood, and help you feel more connected to the world.</string>
+
+    <string name="tip14_title">Set a Goal</string>
+    <string name="tip14_des">Write down one meaningful goal you want to achieve this month. Break it into small steps and commit to taking the first step today. Every journey begins with one step.</string>
+
+    <string name="tip15_title">Practice Deep Breathing</string>
+    <string name="tip15_des">Try the 4-7-8 breathing technique. Inhale for 4 seconds, hold for 7, exhale for 8. Do this 3 times whenever you feel stressed or overwhelmed.</string>
+
+    <string name="tip16_title">Limit Screen Time</string>
+    <string name="tip16_des">Set a screen time limit of 2 hours today. Use the extra time to pursue a hobby, spend time with loved ones, or simply rest your eyes and recharge.</string>
+
+    <string name="tip17_title">Do Something Creative</string>
+    <string name="tip17_des">Draw, paint, cook a new recipe, or write a poem. Engaging in creative activities reduces stress, boosts confidence, and helps you express yourself in meaningful ways.</string>
+
+    <string name="tip18_title">Sleep on Time</string>
+    <string name="tip18_des">Aim to be in bed by 10 PM tonight. Quality sleep is the foundation of good health, sharp thinking, and emotional balance. Your body heals and recharges while you sleep.</string>
+
+    <string name="tip19_title">Help Someone Today</string>
+    <string name="tip19_des">Do a small act of kindness for someone around you. Helping others not only makes them feel good but also boosts your own happiness, sense of purpose, and self worth.</string>
+
+    <string name="tip20_title">Stretch Your Body</string>
+    <string name="tip20_des">Spend 15 minutes doing full body stretches today. Stretching improves flexibility, reduces muscle tension, improves posture, and helps you feel more relaxed and energized.</string>
+
+    <string name="tip21_title">Eat Breakfast</string>
+    <string name="tip21_des">Start your day with a proper breakfast today. Eating breakfast jumpstarts your metabolism, improves concentration, and gives you the energy needed to tackle your morning with focus.</string>
+
+    <string name="tip22_title">Avoid Negative People</string>
+    <string name="tip22_des">Spend today being mindful of who you give your energy to. Surround yourself with positive, supportive people who lift you up and inspire you to become a better version of yourself.</string>
+
+    <string name="tip23_title">Practice Self Care</string>
+    <string name="tip23_des">Take a long shower, do a face mask, or simply rest without guilt today. Taking care of yourself is not selfish — it is necessary for you to show up fully for others.</string>
+
+    <string name="tip24_title">Review Your Progress</string>
+    <string name="tip24_des">Look back at the past 23 days and celebrate how far you have come. Acknowledge your growth, forgive your setbacks, and recommit to the person you are becoming.</string>
+
+    <string name="tip25_title">Try a New Hobby</string>
+    <string name="tip25_des">Explore something you have always been curious about — photography, gardening, cooking, or coding. Trying new things builds confidence and adds excitement to your everyday life.</string>
+
+    <string name="tip26_title">Spend Time in Silence</string>
+    <string name="tip26_des">Dedicate 15 minutes to complete silence today — no phone, no music, no TV. Silence allows your mind to reset, your creativity to flow, and your inner voice to be heard.</string>
+
+    <string name="tip27_title">Forgive Yourself</string>
+    <string name="tip27_des">Let go of a mistake or regret you have been holding onto. Self forgiveness is not weakness — it is the courage to acknowledge your humanity and choose growth over guilt.</string>
+
+    <string name="tip28_title">Plan Your Week</string>
+    <string name="tip28_des">Take 20 minutes to plan your upcoming week. Write your priorities, schedule important tasks, and set intentions. Planning ahead reduces stress and helps you stay focused on what matters.</string>
+
+    <string name="tip29_title">Celebrate Small Wins</string>
+    <string name="tip29_des">Acknowledge and celebrate every small achievement today no matter how minor it seems. Progress is progress. Each small win builds momentum and confidence for the bigger goals ahead.</string>
+
+    <string name="tip30_title">Reflect and Continue</string>
+    <string name="tip30_des">You made it through 30 days! Reflect on your journey, notice the changes in yourself, and commit to continuing these healthy habits. This is not the end — it is just the beginning.</string>
+
+</resources>
